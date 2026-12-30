@@ -1,0 +1,17 @@
+# Maven compiled files
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Eclipse project files
+.project
+.classpath
+.settings/
+.metadata/
+bin/
+
+# macOS system files
+.DS_Store
+
+# Logs and local secrets
+*.log
+.env
