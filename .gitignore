@@ -15,3 +15,6 @@ bin/
 # Logs and local secrets
 *.log
 .env
+
+node_modules/
+dist/
